@@ -9,13 +9,13 @@ Consiste de um Front-end em React + React Router (Vite), e um back-end simulado 
 ## VISÃO GERAL
 O front-end é organizado da seguinte forma:
 
-### HOME
+### Home
 O topo possui um menu para navegação ("Início" e "Livros") e logo abaixo, espaço para abas de livros abertos. Quando o banco de dados já está populado, a página inicial exibe cards com a última citação editada, alem de listas de últimos livros e autores. Caso não haja dados no BD, linka para o formulário  de cadastro de livro.
 
-### LIVROS
+### Livros
 Exibe um formulário para cadastro de livros, com dados que podem ser preenchidos à mão ou via busca por ISBN [API Open Library](https://openlibrary.org/dev/docs/api/books). Abaixo do formulário, uma tabela ordenável/ filtrável com os livros já cadastrados. Os títulos dos livros podem ser clicados para abrir suas páginas individuais.
 
-### PÁGINAS DE LIVRO
+### Páginas de livro
 Ao abrir, cria uma aba com o titulo do livro abaixo da navegação. A página contém um header com informações básicas do livro (editável e expansível para infos completas); um botão que abre o formulário de inserir citação; E uma sequência de cards de citação, com campo de busca para filtragem e ordenação cronológica ou por página. É possível manter mais de uma aba na navegação para consulta rápida, conforme se abre páginas de livro (mas os dados são recuperados toda vez em que se abre uma aba). As abas também podem ser fechadas clicando no "X"
 
 ## POSSIBILIDADES
