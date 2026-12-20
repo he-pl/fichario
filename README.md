@@ -34,7 +34,7 @@ Algumas mudanças no aplicativo cogitadas para o futuro:
 ***Livros***
 - Armazenar imagem da capa 
 - exibir as entradas da tabela como cards mais amigáveis, com imagem da capa
-- preenchimento automático de citação a partir de google lens ou OCR.
+- preenchimento automático de citação a partir de Google Lens ou OCR.
 - busca de livro e recuperação de dados via Google Lens
 - permitir a recuperação de dados de livros por mais parâmetros além do ISBN, e busca em outras APIs.
 - paginação da tabela
