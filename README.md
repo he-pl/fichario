@@ -7,6 +7,8 @@
 Consiste de um Front-end em React + React Router (Vite), e um back-end simulado em Express com os dados salvos em `server/db.json`.
 
 ## VISÃO GERAL
+![Captura de tela](thumb.png)
+
 O front-end é organizado da seguinte forma:
 
 ### Home
