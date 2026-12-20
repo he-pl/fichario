@@ -1,0 +1,367 @@
+{
+  "books": [
+    {
+      "id": "b_1",
+      "isbn": "8573022248",
+      "title": "O Clube dos Anjos",
+      "subtitle": "",
+      "authors": [
+        {
+          "lastName": "Verissimo",
+          "firstName": "Luis Fernando"
+        }
+      ],
+      "edition": "",
+      "place": "Rio de Janeiro",
+      "publisher": "Objetiva",
+      "year": "1998",
+      "volume": "",
+      "pages": "",
+      "createdAt": "2026-12-18T12:00:01.000Z",
+      "updatedAt": "2026-12-18T12:00:01.000Z",
+      "ebook": true
+    },
+    {
+      "id": "b_2",
+      "isbn": "9788576050018",
+      "title": "Administração de Marketing",
+      "subtitle": "",
+      "authors": [
+        {
+          "lastName": "Kotler",
+          "firstName": "Philip"
+        },
+        {
+          "lastName": "Keller",
+          "firstName": "Kevin Lane"
+        }
+      ],
+      "edition": "",
+      "place": "São Paulo",
+      "publisher": "Prentice Hall",
+      "year": "2005",
+      "volume": "",
+      "pages": "",
+      "createdAt": "2026-12-18T12:00:02.000Z",
+      "updatedAt": "2026-12-19T03:05:05.646Z",
+      "ebook": false
+    },
+    {
+      "id": "b_3",
+      "isbn": "8571644519",
+      "title": "O povo brasileiro",
+      "subtitle": "a formação e o sentido do Brasil",
+      "authors": [
+        {
+          "lastName": "Ribeiro",
+          "firstName": "Darcy"
+        }
+      ],
+      "edition": "",
+      "place": "São Paulo, Brazil",
+      "publisher": "Companhia das Letras",
+      "year": "1995",
+      "volume": "",
+      "pages": "",
+      "createdAt": "2026-12-18T12:00:03.000Z",
+      "updatedAt": "2026-12-18T12:00:03.000Z",
+      "ebook": false
+    },
+    {
+      "id": "b_4",
+      "isbn": "9788441543348",
+      "title": "Curso intensivo de Python, 2ª edición",
+      "subtitle": "Introducción práctica a la programación basada en proyectos",
+      "authors": [
+        {
+          "lastName": "Matthes",
+          "firstName": "Eric"
+        }
+      ],
+      "edition": "",
+      "place": "",
+      "publisher": "ANAYA MULTIMEDIA",
+      "year": "2021",
+      "volume": "",
+      "pages": "",
+      "createdAt": "2026-12-18T12:00:06.000Z",
+      "updatedAt": "2026-12-18T12:00:06.000Z",
+      "ebook": false
+    },
+    {
+      "id": "b_5",
+      "isbn": "9788516048204",
+      "title": "Gramática y práctica de español para brasileños con respuestas",
+      "subtitle": "",
+      "authors": [
+        {
+          "lastName": "Fanjul",
+          "firstName": "Adrián Pablo"
+        }
+      ],
+      "edition": "",
+      "place": "Sao Paulo",
+      "publisher": "Santillana, Editora Moderna",
+      "year": "2005",
+      "volume": "",
+      "pages": "",
+      "createdAt": "2026-12-18T12:00:07.000Z",
+      "updatedAt": "2026-12-18T12:00:07.000Z",
+      "ebook": false
+    },
+    {
+      "isbn": "9780198614388",
+      "title": "Little Oxford English Dictionary",
+      "subtitle": "",
+      "authors": [
+        {
+          "lastName": "Hawker",
+          "firstName": "Sara"
+        }
+      ],
+      "edition": "",
+      "place": "New York",
+      "publisher": "Oxford University Press",
+      "year": "2006",
+      "volume": "",
+      "pages": 818,
+      "id": "b_mxt3iwpib2y",
+      "createdAt": "2026-12-18T14:41:07.350Z",
+      "updatedAt": "2026-12-18T14:49:33.760Z",
+      "ebook": false
+    },
+    {
+      "ebook": false,
+      "isbn": "9786559211722",
+      "title": "O despertar de tudo",
+      "subtitle": "Uma nova história da humanidade",
+      "authors": [
+        {
+          "lastName": "Graeber",
+          "firstName": "David"
+        },
+        {
+          "lastName": "Wengrow",
+          "firstName": "David"
+        }
+      ],
+      "edition": "",
+      "place": "São Paulo, Brazil",
+      "publisher": "Companhia das Letras",
+      "year": "2022",
+      "volume": "",
+      "pages": "",
+      "id": "b_mxuw2bozqhm",
+      "createdAt": "2026-12-19T20:47:48.659Z",
+      "updatedAt": "2026-12-19T20:48:28.953Z"
+    },
+    {
+      "ebook": false,
+      "isbn": "0140006168",
+      "title": "The Picture of Dorian Gray (Modern Classics)",
+      "subtitle": "",
+      "authors": [
+        {
+          "lastName": "Wilde",
+          "firstName": "Oscar"
+        }
+      ],
+      "edition": "",
+      "place": "Harmondsworth",
+      "publisher": "Penguin (Non-Classics)",
+      "year": "1973",
+      "volume": "",
+      "pages": 256,
+      "id": "b_mxuwvkv53sa",
+      "createdAt": "2026-12-19T21:10:33.569Z",
+      "updatedAt": "2026-12-19T21:13:49.245Z"
+    },
+    {
+      "ebook": false,
+      "isbn": "9788535912326",
+      "title": "Histórias Extraordinárias",
+      "subtitle": "",
+      "authors": [
+        {
+          "lastName": "Poe",
+          "firstName": "Edgar Allan"
+        }
+      ],
+      "edition": "",
+      "place": "São Paulo, Brazil",
+      "publisher": "Companhia das Letras",
+      "year": "2008",
+      "volume": "",
+      "pages": 272,
+      "id": "b_mxux30mduk4",
+      "createdAt": "2026-12-19T21:16:20.581Z",
+      "updatedAt": "2026-12-19T21:16:48.557Z"
+    },
+    {
+      "ebook": false,
+      "isbn": "9786501404226",
+      "title": "Matemática básica",
+      "subtitle": "edição definitiva",
+      "authors": [
+        {
+          "lastName": "Lins",
+          "firstName": "V.H.S"
+        }
+      ],
+      "edition": "3",
+      "place": "São Paulo",
+      "publisher": "Möbius",
+      "year": "2025",
+      "volume": "",
+      "pages": "",
+      "id": "b_mxvb49fg7mj",
+      "createdAt": "2026-12-20T03:49:13.276Z",
+      "updatedAt": "2026-12-20T03:56:42.379Z"
+    }
+  ],
+  "quotes": [
+    {
+      "id": "q_1",
+      "bookId": "b_1",
+      "text": "No início, não era apenas o prazer de comer, beber e estar juntos que nos unia. Havia a ostentação, sim. Depois que trocamos o picadinho do Alberi por coisas mais finas, nossos jantares passaram a ser rituais de poder, mesmo que não soubéssemos então. Podíamos comer e beber bem, por isso comíamos e bebíamos do melhor e fazíamos questão de ser vistos e ouvidos no exercício do nosso privilégio. Mas também não era só isso. Não éramos só filhos da puta. Éramos diferentes, e festejávamos a nossa amizade e a nossa singularidade naquelas celebrações barulhentas de um gosto comum. Tínhamos um discernimento superior da vida e dos seus sabores, o que nos unia mesmo era a certeza de que nossa fome representava todos os apetites que um dia nos dariam o mundo. Éramos tão vorazes, no começo, que qualquer coisa menos que o mundo equivaleria a um coito interrompido. Queríamos o mundo, acabamos como fracassados municipais, cada um na sua merda particular.",
+      "pageStart": null,
+      "pageEnd": null,
+      "comment": "Teste de comentário sobre a citação",
+      "createdAt": "2026-12-18T12:00:04.000Z",
+      "updatedAt": "2026-12-18T12:00:04.000Z",
+      "locator": ""
+    },
+    {
+      "id": "q_2",
+      "bookId": "b_2",
+      "text": "A administração de marketing acontece quando pelo menos uma das partes em uma relação de troca potencial procura meios de obter as respostas desejadas das outras partes. Vemos, portanto, a administração de marketing como a arte e a ciência de selecionar mercados-alvo e captar, manter e fidelizar clientes por meio da criação, entrega e comunicação de um valor superior para o cliente.",
+      "pageStart": 3,
+      "pageEnd": null,
+      "comment": "",
+      "createdAt": "2026-12-18T12:00:05.000Z",
+      "updatedAt": "2026-12-19T03:11:09.046Z",
+      "locator": ""
+    },
+    {
+      "id": "q_3",
+      "bookId": "b_4",
+      "text": "Quando aprendemos a trabalhar com arquivos e a salvar dados, as pessoas conseguem usar mais facilmente nossos programas: os usuários são capazes de escolher quais dados fornecer e quando inseri-los (...). Quando aprendemos a lidar com exceções, aprendemos a lidar com situações em que os arquivos não existem e com outros problemas que podem ocasionar a falha dos programas.",
+      "pageStart": 235,
+      "pageEnd": null,
+      "comment": "teste comentário",
+      "createdAt": "2026-12-18T12:00:08.000Z",
+      "updatedAt": "2026-12-18T12:00:08.000Z",
+      "locator": ""
+    },
+    {
+      "id": "q_4",
+      "bookId": "b_4",
+      "text": "Compreender os dicionários possibilita modelar uma variedade de objetos reais com mais acurácia.",
+      "pageStart": 131,
+      "pageEnd": null,
+      "comment": "Utilidade de dicionários",
+      "createdAt": "2026-12-18T12:00:09.000Z",
+      "updatedAt": "2026-12-18T12:00:09.000Z",
+      "locator": ""
+    },
+    {
+      "id": "q_5",
+      "bookId": "b_5",
+      "text": "El género suele estar marcado por la terminación del sustantivo.",
+      "pageStart": 16,
+      "pageEnd": null,
+      "comment": "Gênero em espanhol",
+      "createdAt": "2026-12-18T12:00:10.000Z",
+      "updatedAt": "2026-12-18T12:00:10.000Z",
+      "locator": ""
+    },
+    {
+      "bookId": "b_mxt3iwpib2y",
+      "text": "Viable adjective 1 capable of working successfully. 2 (of a plant, animal, or cell) able to live. ■ Viability noun.",
+      "pageStart": 782,
+      "pageEnd": null,
+      "comment": "",
+      "id": "q_mxt3mszw7on",
+      "createdAt": "2026-12-18T14:44:09.164Z",
+      "updatedAt": "2026-12-18T14:44:09.164Z",
+      "locator": ""
+    },
+    {
+      "bookId": "b_mxt3iwpib2y",
+      "text": "Minimum noun (plural minima or minimums) the smallest ammount, extent, or strenght possible. • adjective smallest in ammount, extent, or strenght",
+      "pageStart": 438,
+      "pageEnd": null,
+      "comment": "",
+      "id": "q_mxt3qax6gz8",
+      "createdAt": "2026-12-18T14:46:52.362Z",
+      "updatedAt": "2026-12-18T14:46:52.362Z",
+      "locator": ""
+    },
+    {
+      "bookId": "b_mxt3iwpib2y",
+      "text": "Product noun 1 an article or substance manufactured for sale. 2 a result of an action or process. 3 a substance produced during a natural, chemical, or manufacturing process. 4 Maths A quantity obtained by multiplying one number by another",
+      "pageStart": 547,
+      "pageEnd": 548,
+      "comment": "",
+      "id": "q_mxt3trgg4am",
+      "createdAt": "2026-12-18T14:49:33.760Z",
+      "updatedAt": "2026-12-18T14:49:33.760Z",
+      "locator": ""
+    },
+    {
+      "bookId": "b_mxuw2bozqhm",
+      "text": "As cidades são coisas tangíveis. Certos elementos de sua infraestrutura física — muros, ruas, parques, esgotos — podem permanecer inalterados por centenas ou mesmo milhares de anos; porém, em termos humanos, elas nunca são estáveis. As pessoas estão chegando e partindo o tempo todo, seja em caráter definitivo, seja periodicamente em feriados e festas, para visitar parentes, fazer negócios, saquear, conhecer e assim por diante; ou apenas para o cumprimento de suas atividades cotidianas. No entanto, as cidades têm uma vida que transcende tudo isso. E o motivo não é a permanência da pedra, da alvenaria ou do adobe; nem o fato de que a maioria das pessoas numa cidade realmente se conhece. O motivo é que elas vão sempre pensar e agir como indivíduos que pertencem à cidade — como londrinos, moscovitas ou cairotas.",
+      "comment": "",
+      "pageStart": 307,
+      "pageEnd": null,
+      "locator": "",
+      "id": "q_mxuw36s9xe3",
+      "createdAt": "2026-12-19T20:48:28.953Z",
+      "updatedAt": "2026-12-19T20:48:28.953Z"
+    },
+    {
+      "bookId": "b_mxuwvkv53sa",
+      "text": "Upstairs, in his own room, Dorian Gray was lying on a sofa, with terror in every tingling fibre of his body. Life had suddenly become too hideous a burden for him to bear. The dreadful death of the unlucky beater, shot in the thicket like a wild animal, had seemed to him to pre-figure death for himself also. He had nearly swooned at what Lord Henry had said in a chance mood of cynical jesting.",
+      "comment": "",
+      "pageStart": 228,
+      "pageEnd": null,
+      "locator": "",
+      "id": "q_mxuwzrulfec",
+      "createdAt": "2026-12-19T21:13:49.245Z",
+      "updatedAt": "2026-12-19T21:13:49.245Z"
+    },
+    {
+      "bookId": "b_mxux30mduk4",
+      "text": "Todo o ar do quarto respirava morte; mas o cheiro característico do ataúde me fazia mal e imaginava que um odor deletério se exalava já do cadáver. Teria dado mundos para escapar, para livrar-me da perniciosa influência mortuária, para respirar, uma vez ainda, o ar puro dos céus eternos. Mas, faleciam-me as forças para mover-me, meus joelhos tremiam e me sentia como que enraizado no solo, contemplando fixamente o rígido cadáver, estendido ao comprido, no caixão aberto.",
+      "comment": "",
+      "pageStart": 140,
+      "pageEnd": null,
+      "locator": "",
+      "id": "q_mxux3m7h4nf",
+      "createdAt": "2026-12-19T21:16:48.557Z",
+      "updatedAt": "2026-12-19T21:16:48.557Z"
+    },
+    {
+      "bookId": "b_mxvb49fg7mj",
+      "text": "Muitas vezes, tomamos decisões com base na intuição, ou seja, em uma percepção imediata e subjetiva da realidade. No entanto, a intuição pode nos enganar. A lógica, por outro lado, estabelece um método rigoroso para avaliar a veracidade de proposições  e a validade de argumentos.",
+      "comment": "",
+      "pageStart": 3,
+      "pageEnd": null,
+      "locator": "",
+      "id": "q_mxvb8gh60kz",
+      "createdAt": "2026-12-20T03:52:29.034Z",
+      "updatedAt": "2026-12-20T03:52:29.034Z"
+    },
+    {
+      "bookId": "b_mxvb49fg7mj",
+      "text": "Na definição ingênua, explorada no século XIX pioneiramente pelo matemático Georg Cantor, um conjunto é simplesmente uma coleção de elementos. Inclusive, com frequência usaremos a palavra \"coleção\" como sinônimo para \"conjunto\". (...) Esses elementos podem ser, ingenuamente, qualquer coisa.",
+      "comment": "",
+      "pageStart": 225,
+      "pageEnd": null,
+      "locator": "",
+      "id": "q_mxvbdvyir75",
+      "createdAt": "2026-12-20T03:56:42.379Z",
+      "updatedAt": "2026-12-20T03:56:42.379Z"
+    }
+  ]
+}
