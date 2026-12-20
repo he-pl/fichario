@@ -21,17 +21,17 @@ Ao abrir, cria uma aba com o titulo do livro abaixo da navegação. A página co
 ## POSSIBILIDADES
 Algumas mudanças no aplicativo cogitadas para o futuro:
 
-***Cadastro de usuários***
+### Cadastro de usuários
 - Tabela de usuários e implementação de autenticação e permissões
 
-***Projetos***
+### Projetos
 - Funcionalidade para vincular livros e citações a projetos específicos (como um artigo, uma tese, uma resenha). Autor poderá convidar outros usuários para o projeto (como co-autores ou orientador), com prerrogativa de adicionar livros e citações.
 
-***Autores***
+### Autores
 - Nome clicável na lista da Home, levando para uma versão filtrada por autor da tabela de livros  
 - Entidade própria para autores no BD, para possibilitar guardar diferentes pseudônimos, imagem, etc; e possibilitar fazer uma pagina individual de autor, com dados e lista de livros associados à pessoa
 
-***Livros***
+### Livros
 - Armazenar imagem da capa 
 - exibir as entradas da tabela como cards mais amigáveis, com imagem da capa
 - preenchimento automático de citação a partir de Google Lens ou OCR.
@@ -40,7 +40,7 @@ Algumas mudanças no aplicativo cogitadas para o futuro:
 - paginação da tabela
 - shift + click para abrir aba em segundo plano
 
-***Referências***
+### Referências 
 - Testar usar os dados do BD para gerar automaticamente a referência bibliográfica de um livro, em formatos como ABNT e outros.
 - Quando a funcionalidade de projeto estiver instalada, criar uma opção de gerar a lista de referências bibliográficas associadas ao projeto
 
@@ -64,11 +64,11 @@ npm run dev      # app em http://localhost:5173
 Abra <http://localhost:5173> no navegador. A ordem de início não importa, mas, com o servidor parado, a interface mostra "Servidor indisponível".
 
 ## Estrutura
-***/Server***
+### /Server
 - **index.js:** API REST (Express). Latência de 400 ms para visualização de spinners etc
-- db.json: "Banco de dados": { books: [], quotes: [] }
+- **db.json:** "Banco de dados": { books: [], quotes: [] }
 
-***/Client***
+### /Client
 - **client/src/main.jsx:** providers + rotas
 - **client/src/api.js:** chamadas à API e hook useLoad
 - **client/src/context.jsx:** avisos (toasts) e abas abertas
