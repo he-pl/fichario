@@ -33,6 +33,9 @@ Algumas mudanças no aplicativo cogitadas para o futuro:
 - Nome clicável na lista da Home, levando para uma versão filtrada por autor da tabela de livros  
 - Entidade própria para autores no BD, para possibilitar guardar diferentes pseudônimos, imagem, etc; e possibilitar fazer uma pagina individual de autor, com dados e lista de livros associados à pessoa
 
+### Citações
+- Campo de texto com possibilidade de formatação, para cópia mais precisa.
+
 ### Livros
 - Armazenar imagem da capa 
 - exibir as entradas da tabela como cards mais amigáveis, com imagem da capa
